@@ -12,11 +12,40 @@ import Calculator from '../components/Calculator.astro';
 import ConsultationGallery from '../components/ConsultationGallery.astro';
 import ArticleSection from '../components/ArticleSection.astro';
 import Footer from '../components/Footer.astro';
+
+const homeSchemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://borpilenusantara.com/#organization",
+    "name": "Borpile Nusantara",
+    "legalName": "PT. Borpile Nusantara",
+    "url": "https://borpilenusantara.com/",
+    "telephone": "+6285183005070",
+    "description": "Kontraktor spesialis jasa bore pile hydraulic rig, mini crane, pancang HSPD, dan sedot lumpur terpercaya di seluruh Indonesia dengan armada sendiri.",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Indonesia"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://borpilenusantara.com/#website",
+    "url": "https://borpilenusantara.com/",
+    "name": "Borpile Nusantara",
+    "inLanguage": "id-ID",
+    "publisher": {
+      "@id": "https://borpilenusantara.com/#organization"
+    }
+  }
+];
 ---
 
 <Layout
   title="Jasa Bor Pile dan Tiang Pancang Terpercaya Indonesia - Borpile Nusantara"
   description="Kontraktor spesialis jasa bore pile hydraulic rig, mini crane, pancang HSPD, dan sedot lumpur terpercaya di seluruh Indonesia dengan armada sendiri."
+  schemas={homeSchemas}
 >
   <Header />
   <main>

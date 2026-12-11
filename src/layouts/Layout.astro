@@ -4,12 +4,22 @@ import FloatingWhatsApp from '../components/FloatingWhatsApp.astro';
 interface Props {
   title?: string;
   description?: string;
+  image?: string;
+  ogType?: string;
+  schemas?: Record<string, unknown>[];
 }
 
 const {
   title = "Jasa Bor Pile dan Pancang Terpercaya Indonesia - Borpile Nusantara",
-  description = "Kontraktor spesialis bore pile hydraulic rig, mini crane, pancang HSPD, dan sedot lumpur terpercaya di seluruh Indonesia dengan armada sendiri."
+  description = "Kontraktor spesialis bore pile hydraulic rig, mini crane, pancang HSPD, dan sedot lumpur terpercaya di seluruh Indonesia dengan armada sendiri.",
+  image = "/images/hero-bg.webp",
+  ogType = "website",
+  schemas = []
 } = Astro.props;
+
+const siteUrl = Astro.site?.href ?? "https://borpilenusantara.com/";
+const canonicalUrl = new URL(Astro.url.pathname, siteUrl).href;
+const ogImageUrl = new URL(image, siteUrl).href;
 ---
 
 <!doctype html>
@@ -19,10 +29,29 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
+    <link rel="canonical" href={canonicalUrl} />
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content="PT. Borpile Nusantara" />
     <meta name="publisher" content="PT. Borpile Nusantara" />
+
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:alt" content={title} />
+    <meta property="og:site_name" content="Borpile Nusantara" />
+    <meta property="og:locale" content="id_ID" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    {schemas.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
 
     <!-- Google Fonts: Poppins (Urban Mechline Standard) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
