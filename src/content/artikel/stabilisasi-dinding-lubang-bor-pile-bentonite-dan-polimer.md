@@ -1,5 +1,5 @@
 ---
-title: 'Stabilisasi Dinding Lubang Bor Pile: Penggunaan Cairan Bentonite vs Polimer Sintetis'
+title: 'Jasa Bor Pile & Harga: Stabilisasi Dinding Lubang Bor Pile: Penggunaan Cairan Bentonite vs Polimer Sintetis'
 seoTitle: 'Stabilisasi Lubang Bor Pile Bentonite vs Polimer Sintetis'
 description: 'Panduan teknis stabilisasi dinding lubang tiang bor pile: perbandingan slurry bentonite vs polimer sintetis, uji corong Marsh, sand content, dan izin disposal.'
 publishDate: '4 November 2026'

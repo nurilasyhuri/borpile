@@ -1,5 +1,5 @@
 ---
-title: 'Metode Casing Baja Sementara (Temporary Casing) untuk Mengatasi Lubang Bor Runtuh'
+title: 'Jasa Bor Pile & Harga: Metode Casing Baja Sementara (Temporary Casing) untuk Mengatasi Lubang Bor Runtuh'
 seoTitle: 'Solusi Lubang Bor Longsor Casing Baja Sementara - Teknik Bor Pile'
 description: 'Panduan teknis pemasangan temporary steel casing pada pengeboran bore pile. Solusi efektif mengatasi longsor pada tanah pasir lepas dan muka air tanah tinggi.'
 publishDate: '5 November 2026'

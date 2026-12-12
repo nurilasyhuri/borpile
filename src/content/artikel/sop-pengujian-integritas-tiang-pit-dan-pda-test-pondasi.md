@@ -1,5 +1,5 @@
 ---
-title: 'SOP Pengujian Integritas Tiang Pile Integrity Test (PIT) & PDA Test Pondasi Bor Pile'
+title: 'Jasa Uji Tanah & Pengujian Integritas Tiang Pile Integrity Test (PIT) & PDA Test Pondasi Bor Pile'
 seoTitle: 'SOP Uji Integritas Tiang PIT & PDA Test Pondasi Bor Pile'
 description: 'Standar operasional pengujian tiang bor pile: metode Pile Integrity Test (PIT) ASTM D5882, uji beban dinamis PDA ASTM D4945, dan analisis CAPWAP integritas beton.'
 publishDate: '4 November 2026'

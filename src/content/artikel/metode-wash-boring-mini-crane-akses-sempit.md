@@ -1,5 +1,5 @@
 ---
-title: 'Metode Wash Boring Mini Crane untuk Pengeboran Lahan Akses Sempit di Kawasan Padat'
+title: 'Jasa Uji Tanah & Metode Wash Boring Mini Crane untuk Pengeboran Lahan Akses Sempit di Kawasan Padat'
 seoTitle: 'Wash Boring Mini Crane Akses Sempit - Panduan Proyek'
 description: 'Panduan teknis pengerjaan bore pile wash boring mini crane di gang 3 meter. Sirkulasi air efisien, stabil, dan tembus tanah lempung.'
 publishDate: '24 Oktober 2026'

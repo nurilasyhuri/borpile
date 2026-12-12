@@ -1,5 +1,5 @@
 ---
-title: 'Perhitungan Kebutuhan Besi Tulangan Spiral Tiang Bor Pile Sesuai SNI 2847:2019'
+title: 'Jasa Bor Pile & Harga: Kebutuhan Besi Tulangan Spiral Tiang Bor Pile Sesuai SNI 2847:2019'
 seoTitle: 'Perhitungan Besi Tulangan Spiral Bore Pile SNI 2847:2019'
 description: 'Panduan teknis menghitung jumlah tulangan utama, rasio tulangan spiral, panjang penyaluran sambungan lewatan, dan selimut beton tiang bor pile.'
 publishDate: '5 November 2026'

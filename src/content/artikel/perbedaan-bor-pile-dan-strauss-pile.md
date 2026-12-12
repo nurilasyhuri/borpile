@@ -1,5 +1,5 @@
 ---
-title: 'Perbedaan Bor Pile dan Strauss Pile: Mana Pilihan Tepat untuk Proyek Konstruksi?'
+title: 'Jasa Strauss Pile & Bor Pile dan Strauss Pile: Mana Pilihan Tepat untuk Proyek Konstruksi?'
 seoTitle: 'Perbedaan Bor Pile vs Strauss Pile - Panduan Lengkap Pondasi'
 description: 'Ketahui perbandingan teknis bor pile mesin mini crane vs strauss pile manual. Analisis kapasitas beban tonase, kedalaman tanah keras, dan akses gang.'
 publishDate: '4 November 2026'

@@ -1,5 +1,5 @@
 ---
-title: 'SOP Pengelolaan dan Sedot Lumpur Bore Pile Menggunakan Truk Tangki Vacuum'
+title: 'Jasa Bor Pile & Harga: Pengelolaan dan Sedot Lumpur Bore Pile Menggunakan Truk Tangki Vacuum'
 seoTitle: 'SOP Pengelolaan Sedot Lumpur Bore Pile - Truk Vacuum'
 description: 'Standar operasional pengelolaan dan penyedotan lumpur cair pengeboran dengan armada tangki vacuum tertutup menuju disposal resmi berizin.'
 publishDate: '23 Oktober 2026'

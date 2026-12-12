@@ -1,5 +1,5 @@
 ---
-title: 'Bore Pile Mini Hydraulic Dry System: Solusi Pengeboran Bersih Tanpa Lumpur'
+title: 'Jasa Bor Pile & Harga: Bore Pile Mini Hydraulic Dry System: Solusi Pengeboran Bersih Tanpa Lumpur'
 seoTitle: 'Bore Pile Dry System Bebas Lumpur - Metode Putar Kering'
 description: 'Keunggulan metode bore pile mini hydraulic sistem kering. Pengeboran bersih tanpa ceceran lumpur untuk area basement, gudang, dan ruko aktif.'
 publishDate: '26 Oktober 2026'

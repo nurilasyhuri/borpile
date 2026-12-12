@@ -1,5 +1,5 @@
 ---
-title: 'Contiguous Bore Pile untuk Dinding Penahan Tanah & Galian Basement Gedung'
+title: 'Jasa Bor Pile & Harga: Contiguous Bore Pile untuk Dinding Penahan Tanah & Galian Basement Gedung'
 seoTitle: 'Contiguous Bore Pile Dinding Penahan Tanah Basement - Panduan'
 description: 'Panduan teknis perancangan contiguous bored pile wall untuk galian basement dan retaining wall tebing. Analisis stabilitas tanah lateral dan metode capping beam.'
 publishDate: '5 November 2026'

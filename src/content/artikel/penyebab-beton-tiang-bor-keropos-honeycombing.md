@@ -1,5 +1,5 @@
 ---
-title: 'Penyebab Beton Tiang Bor Keropos (Honeycombing) dan Cara Menghindari Cacat Cor Pipa Tremi'
+title: 'Jasa Bor Pile & Harga: Penyebab Beton Tiang Bor Keropos (Honeycombing) dan Cara Menghindari Cacat Cor Pipa Tremi'
 seoTitle: 'Penyebab Tiang Bor Keropos & Solusi Pipa Tremi - Panduan Mutu'
 description: 'Pelajari penyebab tiang bor pile keropos berongga (honeycombing), segregasi agregat, dan leher tiang patah (necking). Panduan pencegahan berstandar SNI.'
 publishDate: '5 November 2026'

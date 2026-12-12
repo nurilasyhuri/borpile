@@ -1,5 +1,5 @@
 ---
-title: 'Perhitungan Kapasitas Daya Dukung Tiang Bore Pile Berdasarkan Data N-SPT & Sondir Tanah'
+title: 'Jasa Uji Tanah: Kapasitas Daya Dukung Tiang Bore Pile Berdasarkan Data N-SPT & Sondir Tanah'
 seoTitle: 'Perhitungan Daya Dukung Tiang Bore Pile Data N-SPT Sondir'
 description: 'Panduan teknis menghitung kapasitas daya dukung aksial tiang bore pile rumus Meyerhof, tahanan ujung, friksi selimut, dan faktor keamanan SNI 8460:2017.'
 publishDate: '4 November 2026'

@@ -1,5 +1,5 @@
 ---
-title: 'Pondasi Bore Pile Rumah Tinggal 2–3 Lantai: Bebas Retak Tembok, Kuat, & Hemat Biaya'
+title: 'Jasa Bor Pile & Harga: Pondasi Bore Pile Rumah Tinggal 2–3 Lantai: Bebas Retak Tembok, Kuat, & Hemat Biaya'
 seoTitle: 'Pondasi Bore Pile Rumah 2-3 Lantai - Bebas Retak Tembok'
 description: 'Panduan lengkap pondasi bore pile untuk rumah tingkat 2 dan 3 lantai. Analisis beban kolom, diameter ideal 30-40 cm, dan perbandingan hemat biaya.'
 publishDate: '5 November 2026'

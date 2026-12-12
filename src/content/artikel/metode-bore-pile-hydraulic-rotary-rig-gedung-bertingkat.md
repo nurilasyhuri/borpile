@@ -1,5 +1,5 @@
 ---
-title: 'Metode Kerja Bore Pile Hydraulic Rotary Rig untuk Konstruksi Gedung & Jembatan'
+title: 'Jasa Bor Pile & Harga: Metode Kerja Bore Pile Hydraulic Rotary Rig untuk Konstruksi Gedung & Jembatan'
 seoTitle: 'Metode Bore Pile Hydraulic Rotary Rig Gedung & Jembatan'
 description: 'Spesifikasi dan metode pengeboran tiang bor hydraulic rotary rig torsi tinggi, sistem kelly bar teleskopik, stabilitas casing, dan kapasitas diameter hingga 150 cm.'
 publishDate: '4 November 2026'

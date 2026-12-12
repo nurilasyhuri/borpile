@@ -1,5 +1,5 @@
 ---
-title: 'Pentingnya Uji Sondir Tanah Sebelum Memulai Proyek Bor Pile'
+title: 'Jasa Uji Tanah & Pentingnya Uji Sondir Tanah Sebelum Memulai Proyek Bor Pile'
 seoTitle: 'Pentingnya Uji Sondir Tanah Sebelum Bor Pile - Panduan CPT'
 description: 'Panduan uji sondir CPT dan N-SPT untuk pondasi bor pile. Mengetahui elevasi tanah keras, daya dukung tanah, dan mencegah kegagalan struktur.'
 publishDate: '27 Oktober 2026'

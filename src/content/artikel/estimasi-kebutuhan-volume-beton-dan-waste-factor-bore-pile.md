@@ -1,5 +1,5 @@
 ---
-title: 'Estimasi Kebutuhan Volume Beton Ready Mix & Overbreak Factor Tiang Bor Pile'
+title: 'Jasa Bor Pile & Harga: Estimasi Kebutuhan Volume Beton Ready Mix & Overbreak Factor Tiang Bor Pile'
 seoTitle: 'Perhitungan Volume Beton & Overbreak Factor Bore Pile'
 description: 'Panduan teknis menghitung volume beton ready mix tiang bore pile, rumus overbreak factor tanah lunak, slump pipa tremi, dan elevasi over-pour cut-off level.'
 publishDate: '4 November 2026'

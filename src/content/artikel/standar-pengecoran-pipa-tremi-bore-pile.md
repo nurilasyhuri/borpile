@@ -1,5 +1,5 @@
 ---
-title: 'Standar Pengecoran Tiang Bor Sistem Pipa Tremi: Mencegah Beton Keropos di Lapangan'
+title: 'Jasa Bor Pile & Harga: Pengecoran Tiang Bor Sistem Pipa Tremi: Mencegah Beton Keropos di Lapangan'
 seoTitle: 'Standar Pengecoran Tremi Bore Pile - Mutu Beton SNI'
 description: 'Prosedur pengecoran tiang bor pile metode pipa tremi berstandar SNI. Mencegah segregasi campuran beton ready mix dan rongga udara di dasar tiang.'
 publishDate: '22 Oktober 2026'
