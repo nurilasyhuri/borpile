@@ -5,7 +5,7 @@ description: 'Standar operasional pengelolaan dan penyedotan lumpur cair pengebo
 publishDate: '23 Oktober 2026'
 author: 'Tim Teknik Borpile Nusantara'
 category: 'Manajemen Limbah & K3'
-tags: ['sedot lumpur bore pile', 'truk tangki vacuum', 'limbah lumpur bor', 'k3 lingkungan']
+tags: ['sedot lumpur bore pile', 'truk tangki vacuum', 'limbah lumpur bor', 'k3 lingkungan', 'jasa bor pile profesional', 'harga jasa bor pile per meter', 'kontraktor bore pile', 'jasa bor pile mini crane']
 heroImage: '/images/machine-vacuum.webp'
 featured: false
 ---
@@ -64,3 +64,22 @@ Pastikan pekerjaan pondasi Anda berjalan lancar tanpa kendala limbah lumpur di b
 * **Mobilisasi Armada:** Siap kirim ke berbagai lokasi proyek dengan armada tangki mandiri
 * **Hotline WhatsApp Resmi:** 0851-8300-5070
 * **Komitmen Layanan:** Armada Tangki Sendiri, Tanggap Cepat, & Lokasi Disposal Legal.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Bor Pile Profesional, Kontraktor & Harga per Meter
+
+Sedang mencari **jasa bor pile profesional**, **kontraktor bore pile berpengalaman**, atau info **harga jasa bor pile per meter**? **Borpile Nusantara** melayani pengeboran pondasi menggunakan mesin Mini Crane, Gawangan, hingga Hydraulic Rotary Rig dengan mutu SNI dan mobilisasi nasional.
+
+- **Jasa Bor Pile Diameter 30 cm – 120 cm**: Melayani pondasi rumah bertingkat, ruko, gudang, pabrik, jembatan, hingga tower.
+- **Metode Dry Drilling & Wash Boring Presisi**: Tanpa getaran berlebih, aman untuk area perkotaan padat dan bangunan eksisting.
+- **Harga Bor Pile per Meter Kompetitif & Transparan**: Tersedia paket jasa bor saja atau borongan penuh termasuk pembesian dan pengecoran.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga jasa bor pile per meter untuk rumah, ruko, atau gudang?**
+Harga jasa bor pile per meter dipengaruhi oleh diameter tiang, kedalaman bor, jenis mesin (mini crane atau rotary rig), serta jumlah titik. Tim Borpile Nusantara siap memberikan estimasi RAB cepat berdasarkan denah Anda.
+
+**Apakah tersedia layanan survey lokasi sebelum pekerjaan bor pile dimulai?**
+Ya, tim kami dapat melakukan pengecekan akses lokasi, kondisi tanah, dan kebutuhan mobilisasi armada agar eksekusi berjalan lancar.

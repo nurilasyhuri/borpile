@@ -2,6 +2,144 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_MARKER = '<!-- buying-kw-v1 -->';
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "strauss",
+    "tags": [
+      "jasa strauss pile profesional",
+      "harga bor pile manual per meter",
+      "kontraktor pondasi rumah",
+      "jasa pengeboran strauss pile"
+    ],
+    "h2": "Jasa Strauss Pile, Kontraktor Pondasi & Harga per Meter",
+    "intro": "Membutuhkan **jasa strauss pile** untuk pondasi rumah tinggal, ruko, atau pagar di gang sempit? **Borpile Nusantara** menyediakan **kontraktor pengeboran strauss pile profesional** dengan pengerjaan cepat, bebas getaran, dan **harga bor pile manual per meter** yang transparan.",
+    "bullets": [
+      "**Jasa Pengeboran Strauss Pile Diameter 20 – 40 cm**: Ideal untuk lokasi padat penduduk tanpa akses alat berat besar.",
+      "**Paket Borongan Jasa + Besi + Pengecoran**: Tersedia opsi jasa bor saja maupun terima beres termasuk pembesian dan cor beton.",
+      "**Harga Strauss Pile per Meter Kompetitif**: Estimasi volume akurat sesuai gambar struktur dan kondisi lapisan tanah."
+    ],
+    "faqQ1": "Berapa harga jasa strauss pile per meter lari?",
+    "faqA1": "Harga strauss pile per meter ditentukan oleh diameter lubang bor, kedalaman rencana, jumlah titik, dan kondisi tanah. Hubungi Borpile Nusantara untuk penawaran harga dan jadwal survey lokasi.",
+    "faqQ2": "Apakah jasa strauss pile aman untuk bangunan di samping rumah tetangga?",
+    "faqA2": "Sangat aman, karena metode putar manual bekerja tanpa getaran pukul sehingga tidak menimbulkan retak pada dinding bangunan sekitar."
+  },
+  {
+    "pattern": "pancang|hidrolik|hspd|sheet pile",
+    "tags": [
+      "jasa pancang hidrolik",
+      "kontraktor pondasi dalam",
+      "harga jasa pemancangan per meter",
+      "jasa bore pile & pancang"
+    ],
+    "h2": "Kontraktor Jasa Pancang Hidrolik, Bore Pile & Harga Proyek",
+    "intro": "Mencari **kontraktor jasa pancang hidrolik** atau **jasa pondasi dalam minim getaran** untuk gedung, gudang, dan infrastruktur? **Borpile Nusantara** siap memobilisasi armada lengkap dengan tenaga operator bersertifikat dan standar K3 ketat.",
+    "bullets": [
+      "**Jasa Pemancangan & Bore Pile Skala Proyek**: Cocok untuk gedung bertingkat, pabrik, jembatan, dan dinding penahan tanah.",
+      "**Mobilisasi Armada Cepat Se-Indonesia**: Dukungan alat berat terawat untuk menjaga ketepatan jadwal konstruksi.",
+      "**Penawaran Harga & RAB Pondasi Transparan**: Tersedia skema kontrak borongan per meter lari sesuai spesifikasi konsultan."
+    ],
+    "faqQ1": "Bagaimana cara mendapatkan estimasi harga jasa pancang atau bore pile?",
+    "faqA1": "Kirimkan data gambar struktur, jumlah titik, diameter/dimensi tiang, dan hasil sondir/N-SPT (jika ada) kepada tim Borpile Nusantara untuk perhitungan RAB resmi.",
+    "faqQ2": "Apakah Borpile Nusantara melayani proyek di luar Jabodetabek?",
+    "faqA2": "Ya, kami melayani mobilisasi proyek pondasi ke seluruh Jawa, Sumatera, Kalimantan, Sulawesi, dan Bali."
+  },
+  {
+    "pattern": "pda|pit|sondir|uji|soil",
+    "tags": [
+      "jasa uji pda & pit test",
+      "jasa sondir tanah proyek",
+      "kontraktor bor pile resmi",
+      "harga jasa uji pondasi"
+    ],
+    "h2": "Jasa Uji Sondir, PDA/PIT Test & Kontraktor Bor Pile Terintegrasi",
+    "intro": "Butuh **jasa uji sondir tanah**, **jasa PDA/PIT test tiang bor**, sekaligus **kontraktor jasa bor pile** dalam satu pintu? **Borpile Nusantara** memastikan daya dukung pondasi proyek Anda terverifikasi secara geoteknik dan memenuhi standar SNI.",
+    "bullets": [
+      "**Jasa Soil Investigation (Sondir & Boring N-SPT)**: Laporan geoteknik akurat sebagai dasar desain kedalaman pondasi.",
+      "**Jasa Pengujian Daya Dukung Tiang (PDA & PIT Test)**: Memastikan integritas beton tiang bor tanpa cacat struktural.",
+      "**Kontraktor Eksekusi Bor Pile Mini Crane & Rotary Rig**: Solusi menyeluruh dari penyelidikan tanah hingga pengecoran tiang."
+    ],
+    "faqQ1": "Berapa biaya jasa uji sondir dan PDA/PIT test untuk proyek?",
+    "faqA1": "Biaya tergantung jumlah titik uji, lokasi proyek, dan kedalaman penyelidikan tanah. Hubungi tim teknik kami untuk penawaran paket hemat bersama pekerjaan bor pile.",
+    "faqQ2": "Apakah hasil uji disertai laporan resmi untuk keperluan IMB/PBG?",
+    "faqA2": "Ya, seluruh pengujian dilengkapi laporan teknis lengkap yang dapat digunakan konsultan perencana maupun pengurusan perizinan bangunan."
+  },
+  {
+    "pattern": ".*",
+    "tags": [
+      "jasa bor pile profesional",
+      "harga jasa bor pile per meter",
+      "kontraktor bore pile",
+      "jasa bor pile mini crane"
+    ],
+    "h2": "Jasa Bor Pile Profesional, Kontraktor & Harga per Meter",
+    "intro": "Sedang mencari **jasa bor pile profesional**, **kontraktor bore pile berpengalaman**, atau info **harga jasa bor pile per meter**? **Borpile Nusantara** melayani pengeboran pondasi menggunakan mesin Mini Crane, Gawangan, hingga Hydraulic Rotary Rig dengan mutu SNI dan mobilisasi nasional.",
+    "bullets": [
+      "**Jasa Bor Pile Diameter 30 cm – 120 cm**: Melayani pondasi rumah bertingkat, ruko, gudang, pabrik, jembatan, hingga tower.",
+      "**Metode Dry Drilling & Wash Boring Presisi**: Tanpa getaran berlebih, aman untuk area perkotaan padat dan bangunan eksisting.",
+      "**Harga Bor Pile per Meter Kompetitif & Transparan**: Tersedia paket jasa bor saja atau borongan penuh termasuk pembesian dan pengecoran."
+    ],
+    "faqQ1": "Berapa harga jasa bor pile per meter untuk rumah, ruko, atau gudang?",
+    "faqA1": "Harga jasa bor pile per meter dipengaruhi oleh diameter tiang, kedalaman bor, jenis mesin (mini crane atau rotary rig), serta jumlah titik. Tim Borpile Nusantara siap memberikan estimasi RAB cepat berdasarkan denah Anda.",
+    "faqQ2": "Apakah tersedia layanan survey lokasi sebelum pekerjaan bor pile dimulai?",
+    "faqA2": "Ya, tim kami dapat melakukan pengecekan akses lokasi, kondisi tanah, dan kebutuhan mobilisasi armada agar eksekusi berjalan lancar."
+  }
+];
+
+function __enrichBuyingKeywordsMd(raw, slug) {
+  if (!raw || raw.includes(__BUYING_KW_MARKER)) return raw;
+  const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!fmMatch) return raw;
+  let fm = fmMatch[1];
+  const body = raw.slice(fmMatch[0].length);
+  const combined = `${slug} ${fm}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+
+  const inlineMatch = fm.match(/^(tags:\s*)\[(.*?)\](\s*)$/m);
+  if (inlineMatch) {
+    const prefix = inlineMatch[1];
+    const inner = inlineMatch[2];
+    const quoteChar = inner.includes('"') ? '"' : "'";
+    const existing = [];
+    const itemRegex = /["']([^"']+)["']|([^,\s][^,]*)/g;
+    let m;
+    while ((m = itemRegex.exec(inner)) !== null) {
+      const val = (m[1] || m[2] || '').trim();
+      if (val) existing.push(val);
+    }
+    const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+    const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+    if (toAdd.length > 0) {
+      const merged = [...existing, ...toAdd].map((t) => `${quoteChar}${t.replace(new RegExp(quoteChar, 'g'), '')}${quoteChar}`);
+      fm = fm.replace(inlineMatch[0], `${prefix}[${merged.join(', ')}]${inlineMatch[3]}`);
+    }
+  } else {
+    const blockMatch = fm.match(/^tags:\s*\n((?:[ \t]*-[ \t]+.+\n?)+)/m);
+    if (blockMatch) {
+      const blockLines = blockMatch[1].split('\n').filter((l) => l.trim().startsWith('-'));
+      const existing = blockLines.map((l) => l.replace(/^[ \t]*-[ \t]+/, '').replace(/^["']|["']$/g, '').trim());
+      const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+      const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+      if (toAdd.length > 0) {
+        const firstLine = blockLines[0] || "  - 'x'";
+        const indentMatch = firstLine.match(/^([ \t]*-[ \t]+)/);
+        const indent = indentMatch ? indentMatch[1] : '  - ';
+        const trimmedVal = firstLine.replace(/^[ \t]*-[ \t]+/, '').trim();
+        const quote = trimmedVal.startsWith("'") ? "'" : trimmedVal.startsWith('"') ? '"' : '';
+        const extraLines = toAdd.map((t) => `${indent}${quote}${t}${quote}`).join('\n');
+        const originalBlock = blockMatch[0].replace(/\n$/, '');
+        const trailingNl = blockMatch[0].endsWith('\n') ? '\n' : '';
+        fm = fm.replace(blockMatch[0], `${originalBlock}\n${extraLines}${trailingNl}`);
+      }
+    }
+  }
+
+  const section = `\n\n${__BUYING_KW_MARKER}\n---\n\n## ${rule.h2}\n\n${rule.intro}\n\n${rule.bullets.map((b) => `- ${b}`).join('\n')}\n\n### Pertanyaan Umum Seputar Layanan & Harga\n\n**${rule.faqQ1}**\n${rule.faqA1}\n\n**${rule.faqQ2}**\n${rule.faqA2}\n`;
+  return `---\n${fm}\n---${body.trimEnd()}${section}`;
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -284,7 +422,7 @@ function main() {
       continue;
     }
     const content = renderArticle(art, todayStr);
-    fs.writeFileSync(filePath, content, 'utf8');
+    fs.writeFileSync(filePath, __enrichBuyingKeywordsMd(content, art.slug), 'utf8');
     console.log(`[Baru] Sukses membuat: ${art.slug}.md -> "${art.title}"`);
     createdCount++;
   }

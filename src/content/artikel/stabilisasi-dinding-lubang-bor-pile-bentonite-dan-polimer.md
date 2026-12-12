@@ -5,7 +5,7 @@ description: 'Panduan teknis stabilisasi dinding lubang tiang bor pile: perbandi
 publishDate: '4 November 2026'
 author: 'Tim Teknik Borpile Nusantara'
 category: 'Inovasi Alat & Kimia'
-tags: ['bentonite slurry', 'polimer sintetis', 'stabilisasi lubang bor', 'sedot lumpur', 'viskositas marsh']
+tags: ['bentonite slurry', 'polimer sintetis', 'stabilisasi lubang bor', 'sedot lumpur', 'viskositas marsh', 'jasa uji pda & pit test', 'jasa sondir tanah proyek', 'kontraktor bor pile resmi', 'harga jasa uji pondasi']
 heroImage: '/images/machine-vacuum.webp'
 featured: true
 ---
@@ -116,3 +116,22 @@ Pastikan stabilitas lubang bor dan kebersihan lingkungan proyek Anda terkelola p
   ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Uji Sondir, PDA/PIT Test & Kontraktor Bor Pile Terintegrasi
+
+Butuh **jasa uji sondir tanah**, **jasa PDA/PIT test tiang bor**, sekaligus **kontraktor jasa bor pile** dalam satu pintu? **Borpile Nusantara** memastikan daya dukung pondasi proyek Anda terverifikasi secara geoteknik dan memenuhi standar SNI.
+
+- **Jasa Soil Investigation (Sondir & Boring N-SPT)**: Laporan geoteknik akurat sebagai dasar desain kedalaman pondasi.
+- **Jasa Pengujian Daya Dukung Tiang (PDA & PIT Test)**: Memastikan integritas beton tiang bor tanpa cacat struktural.
+- **Kontraktor Eksekusi Bor Pile Mini Crane & Rotary Rig**: Solusi menyeluruh dari penyelidikan tanah hingga pengecoran tiang.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa biaya jasa uji sondir dan PDA/PIT test untuk proyek?**
+Biaya tergantung jumlah titik uji, lokasi proyek, dan kedalaman penyelidikan tanah. Hubungi tim teknik kami untuk penawaran paket hemat bersama pekerjaan bor pile.
+
+**Apakah hasil uji disertai laporan resmi untuk keperluan IMB/PBG?**
+Ya, seluruh pengujian dilengkapi laporan teknis lengkap yang dapat digunakan konsultan perencana maupun pengurusan perizinan bangunan.

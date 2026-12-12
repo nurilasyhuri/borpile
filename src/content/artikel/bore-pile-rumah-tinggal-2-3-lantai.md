@@ -5,7 +5,7 @@ description: 'Panduan lengkap pondasi bore pile untuk rumah tingkat 2 dan 3 lant
 publishDate: '5 November 2026'
 author: 'Tim Teknik Borpile Nusantara'
 category: 'Aplikasi Bangunan'
-tags: ['bore pile rumah tinggal', 'pondasi rumah 2 lantai', 'pondasi rumah 3 lantai', 'pencegah dinding retak', 'mini crane rumah']
+tags: ['bore pile rumah tinggal', 'pondasi rumah 2 lantai', 'pondasi rumah 3 lantai', 'pencegah dinding retak', 'mini crane rumah', 'jasa strauss pile profesional', 'harga bor pile manual per meter', 'kontraktor pondasi rumah', 'jasa pengeboran strauss pile']
 heroImage: '/images/machine-strauss.webp'
 featured: false
 ---
@@ -115,3 +115,22 @@ Amankan investasi hunian keluarga Anda dengan struktur tiang bor pile presisi be
   ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Strauss Pile, Kontraktor Pondasi & Harga per Meter
+
+Membutuhkan **jasa strauss pile** untuk pondasi rumah tinggal, ruko, atau pagar di gang sempit? **Borpile Nusantara** menyediakan **kontraktor pengeboran strauss pile profesional** dengan pengerjaan cepat, bebas getaran, dan **harga bor pile manual per meter** yang transparan.
+
+- **Jasa Pengeboran Strauss Pile Diameter 20 – 40 cm**: Ideal untuk lokasi padat penduduk tanpa akses alat berat besar.
+- **Paket Borongan Jasa + Besi + Pengecoran**: Tersedia opsi jasa bor saja maupun terima beres termasuk pembesian dan cor beton.
+- **Harga Strauss Pile per Meter Kompetitif**: Estimasi volume akurat sesuai gambar struktur dan kondisi lapisan tanah.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga jasa strauss pile per meter lari?**
+Harga strauss pile per meter ditentukan oleh diameter lubang bor, kedalaman rencana, jumlah titik, dan kondisi tanah. Hubungi Borpile Nusantara untuk penawaran harga dan jadwal survey lokasi.
+
+**Apakah jasa strauss pile aman untuk bangunan di samping rumah tetangga?**
+Sangat aman, karena metode putar manual bekerja tanpa getaran pukul sehingga tidak menimbulkan retak pada dinding bangunan sekitar.

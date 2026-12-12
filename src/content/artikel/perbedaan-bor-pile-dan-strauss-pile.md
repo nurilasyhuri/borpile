@@ -5,7 +5,7 @@ description: 'Ketahui perbandingan teknis bor pile mesin mini crane vs strauss p
 publishDate: '4 November 2026'
 author: 'Tim Teknik Borpile Nusantara'
 category: 'Metode Pondasi'
-tags: ['bor pile', 'strauss pile', 'pondasi dalam', 'mini crane', 'perbedaan pondasi']
+tags: ['bor pile', 'strauss pile', 'pondasi dalam', 'mini crane', 'perbedaan pondasi', 'jasa strauss pile profesional', 'harga bor pile manual per meter', 'kontraktor pondasi rumah', 'jasa pengeboran strauss pile']
 heroImage: '/images/machine-strauss.webp'
 featured: true
 ---
@@ -112,3 +112,22 @@ Dapatkan rekomendasi metode tiang pondasi yang paling aman dan efisien sesuai ka
   ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Strauss Pile, Kontraktor Pondasi & Harga per Meter
+
+Membutuhkan **jasa strauss pile** untuk pondasi rumah tinggal, ruko, atau pagar di gang sempit? **Borpile Nusantara** menyediakan **kontraktor pengeboran strauss pile profesional** dengan pengerjaan cepat, bebas getaran, dan **harga bor pile manual per meter** yang transparan.
+
+- **Jasa Pengeboran Strauss Pile Diameter 20 – 40 cm**: Ideal untuk lokasi padat penduduk tanpa akses alat berat besar.
+- **Paket Borongan Jasa + Besi + Pengecoran**: Tersedia opsi jasa bor saja maupun terima beres termasuk pembesian dan cor beton.
+- **Harga Strauss Pile per Meter Kompetitif**: Estimasi volume akurat sesuai gambar struktur dan kondisi lapisan tanah.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga jasa strauss pile per meter lari?**
+Harga strauss pile per meter ditentukan oleh diameter lubang bor, kedalaman rencana, jumlah titik, dan kondisi tanah. Hubungi Borpile Nusantara untuk penawaran harga dan jadwal survey lokasi.
+
+**Apakah jasa strauss pile aman untuk bangunan di samping rumah tetangga?**
+Sangat aman, karena metode putar manual bekerja tanpa getaran pukul sehingga tidak menimbulkan retak pada dinding bangunan sekitar.
