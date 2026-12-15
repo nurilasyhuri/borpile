@@ -10,6 +10,12 @@ heroImage: '/images/machine-minicrane.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+Metode Wash Boring Mini Crane menggunakan rangka tripod/menara ringkas yang mudah dibongkar-pasang masuk gang selebar 2 meter, ideal untuk pengeboran pondasi Ø30–60 cm di permukiman padat dengan biaya mobilisasi jauh lebih ekonomis dibanding rotary rig besar.
+
+---
+
 Pembangunan ruko, hotel butik, klinik kesehatan, dan perumahan bertingkat di kawasan perkotaan kerap menghadapi tantangan aksesibilitas. Jalan lingkungan perumahan atau gang perkotaan umumnya hanya memiliki lebar badan jalan sekitar 3 hingga 4 meter, yang tidak memungkinkan unit alat berat *Hydraulic Rotary Rig* berbobot 40 ton masuk ke lokasi.
 
 Solusi paling efektif dan teruji untuk mengatasi kendala ini adalah **Metode Bore Pile Wash Boring menggunakan sistem Mini Crane**.

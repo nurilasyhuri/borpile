@@ -10,7 +10,11 @@ heroImage: '/images/machine-rig.webp'
 featured: false
 ---
 
-# Jasa Bor Pile Bandung & Cimahi: Solusi Pengeboran Lahan Miring Berkontur & Batuan Keras
+## Jawaban Singkat
+
+Untuk proyek di Bandung, Cimahi, dan Lembang yang didominasi kontur miring serta lapisan batuan andesit/tufa vulkanik keras, Borpile Nusantara menerjunkan alat bor dilengkapi *rock auger / core barrel* guna menjamin kedalaman tiang bor mencapai daya dukung rencana.
+
+---
 
 Wilayah Bandung Raya dan Cimahi didominasi formasi vulkanik tanah berlereng terjal dan batuan andesit keras. Menanam pondasi tiang bor di lereng Dago, Lembang, hingga Cimahi menuntut presisi vertikal dan mata bor khusus pemecah batuan.
 

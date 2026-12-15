@@ -10,7 +10,11 @@ heroImage: '/images/machine-minihydraulic.webp'
 featured: false
 ---
 
-# Jasa Bor Pile Solo & Jogja: Pengeboran Presisi Bebas Getaran untuk Kawasan Heritage & Pemukiman
+## Jawaban Singkat
+
+Di kawasan padat dan cagar budaya Solo, Yogyakarta, dan Sleman, metode bore pile bebas getaran (Mini Crane & Mini Hydraulic Dry System) melindungi bangunan sekitar dari retak sekaligus menembus lapisan pasir merapi secara stabil menggunakan polimer/casing.
+
+---
 
 Wilayah Solo Raya dan Yogyakarta sarat dengan bangunan bersejarah, situs cagar budaya kraton, serta kawasan residensial padat. Menggunakan alat pancang getar konvensional sangat dilarang demi menjaga keutuhan bangunan bersejarah di sekitarnya.
 

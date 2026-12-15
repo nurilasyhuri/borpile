@@ -10,7 +10,11 @@ heroImage: '/images/machine-rig.webp'
 featured: false
 ---
 
-# Contiguous Bore Pile untuk Dinding Penahan Tanah & Galian Basement Gedung
+## Jawaban Singkat
+
+Contiguous Bore Pile adalah deretan tiang bor berdiameter 40–80 cm yang dipasang berjarak rapat (spasi 5–15 cm) untuk menahan tekanan lateral tanah pada galian basement dalam, tebing, dan area berhimpitan dengan gedung tetangga tanpa menimbulkan getaran pemicu retak struktural.
+
+---
 
 Pembuatan ruang bawah tanah (*basement*) untuk area parkir, utilitas MEP gedung, maupun pengamanan lereng curam di tepi sungai menuntut sistem proteksi galian yang luar biasa kokoh. Menggali tanah sedalam 4 hingga 10 meter tepat di samping bangunan tetangga atau badan jalan raya berisiko memicu kelongsoran lereng (*slope failure*) dan penurunan permukaan tanah di sekitarnya jika tidak diproteksi oleh struktur dinding penahan tanah (*earth retaining structure*) yang kaku.
 

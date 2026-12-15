@@ -1,5 +1,47 @@
 {
   "framework": "astro",
   "buildCommand": "astro build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/artikel/jasa-bor-pile-:city-gudang-distribusi-dan-pabrik",
+      "destination": "/artikel/metode-bore-pile-hydraulic-rotary-rig-gedung-bertingkat/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-bor-pile-:city-gudang-distribusi-dan-pabrik/",
+      "destination": "/artikel/metode-bore-pile-hydraulic-rotary-rig-gedung-bertingkat/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-bor-pile-:city-jembatan-dan-dinding-penahan-tebing",
+      "destination": "/artikel/bore-pile-dinding-penahan-tanah-contiguous-pile/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-bor-pile-:city-jembatan-dan-dinding-penahan-tebing/",
+      "destination": "/artikel/bore-pile-dinding-penahan-tanah-contiguous-pile/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-bor-pile-:city-ruko-dan-gedung-komersial",
+      "destination": "/artikel/biaya-jasa-bor-pile-per-meter-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-bor-pile-:city-ruko-dan-gedung-komersial/",
+      "destination": "/artikel/biaya-jasa-bor-pile-per-meter-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-bor-pile-:city-rumah-tinggal-bebas-retak",
+      "destination": "/artikel/bore-pile-rumah-tinggal-2-3-lantai/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-bor-pile-:city-rumah-tinggal-bebas-retak/",
+      "destination": "/artikel/bore-pile-rumah-tinggal-2-3-lantai/",
+      "permanent": true
+    }
+  ]
 }

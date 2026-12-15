@@ -1,22 +1,50 @@
 # Borpile Nusantara (PT. Borpile Nusantara)
 
-> Kontraktor spesialis rekayasa pondasi dalam di seluruh Indonesia dengan armada sendiri: bore pile hydraulic rig, wash boring mini crane, mini hydraulic dry system, tiang pancang tekan hidrolik statis (HSPD) bebas getaran, dan truk tangki vacuum sedot lumpur.
+> Kontraktor spesialis jasa bor pile & rekayasa pondasi dalam di seluruh Indonesia dengan armada sendiri: bore pile hydraulic rotary rig, wash boring mini crane, mini hydraulic dry system bebas lumpur, tiang pancang tekan hidrolik statis (HSPD) bebas getaran, dan truk tangki vacuum sedot lumpur.
 
 ## Layanan Utama
+- **Jasa Bore Pile Hydraulic Rig & Mini Crane**: Pengeboran tiang bor basah (wash boring) dan kering (dry auger) diameter 30–120 cm untuk rumah tinggal 2–3 lantai, ruko, gudang industri, jembatan, dan gedung bertingkat.
+- **Jasa Bore Pile Mini Hydraulic Dry System**: Pengeboran pondasi bersih tanpa lumpur untuk lokasi berakses sempit dan perumahan padat.
+- **Jasa Silent Jacking Pile (HSPD)**: Metode tiang pancang tekan hidrolik statis tanpa getaran untuk kawasan perkotaan padat bangunan.
+- **Jasa Sedot Lumpur Bore Pile (Truk Tangki Vacuum 4.000L)**: Penanganan dan pembuangan limbah lumpur galian bor pile secara bersih.
+- **Standar Teknis & Pengujian**: Mengacu pada SNI 8460:2017 Geoteknik serta dukungan uji Sondir (CPT), N-SPT, PIT, dan PDA Test.
 
-- **Bore Pile Hydraulic Rig & Mini Crane**: Pengeboran tiang bor basah (wash boring) dan kering (dry auger) diameter 30–120 cm untuk proyek rumah tinggal, ruko, jembatan, dan gedung bertingkat.
-- **Bore Pile Mini Hydraulic Dry System**: Pengeboran pondasi untuk lokasi berakses sempit.
-- **Silent Jacking Pile (HSPD)**: Metode tiang pancang tekan hidrolik statis tanpa getaran untuk kawasan padat bangunan.
-- **Truk Tangki Vacuum Sedot Lumpur**: Armada tangki berkapasitas 4.000 liter untuk penanganan dan pembuangan limbah lumpur galian bor pile.
-- **Standar Teknis**: Mengacu pada SNI 8460:2017 Geoteknik serta fasilitas uji PIT dan PDA.
-
-## Wilayah Operasional & Kontak
-
-- **Cakupan Layanan**: Seluruh Indonesia (Jawa, Sumatera, Kalimantan, Sulawesi, Bali, dan Nusa Tenggara)
-- **Hotline / WhatsApp**: 0851-8300-5070 (Setiap Hari, 08:00–17:00 WIB)
+## Wilayah Operasional & Kontak Resmi
+- **Cakupan Layanan**: Seluruh Indonesia (Jabodetabek, Jawa Barat, Jawa Tengah & DIY, Jawa Timur, Bali & Nusa Tenggara, Sumatera, Kalimantan & IKN, Sulawesi)
+- **Hotline / WhatsApp**: +62 851-8300-5070 (0851-8300-5070 — Setiap Hari, 08:00–17:00 WIB)
+- **Website Resmi**: https://borpilenusantara.com/
 
 ## Halaman Publik Utama
-
-- [Beranda](https://borpilenusantara.com/): Profil perusahaan, layanan pondasi dalam, armada alat berat, kalkulator estimasi tiang, dan konsultasi proyek.
-- [Artikel & Panduan Teknik Pondasi](https://borpilenusantara.com/artikel/): Panduan teknis bore pile, estimasi biaya, volume beton, dan informasi layanan per wilayah.
+- [Beranda](https://borpilenusantara.com/): Layanan jasa bor pile, armada alat berat, kalkulator estimasi tiang, proyek, FAQ, dan konsultasi.
+- [Artikel & Panduan Harga/Teknik Pondasi](https://borpilenusantara.com/artikel/): Indeks lengkap 26 artikel pilar teknik pondasi dan layanan wilayah.
 - [Sitemap](https://borpilenusantara.com/sitemap-index.xml): Indeks lengkap halaman publik situs.
+
+## Artikel Pilar Teknis & Estimasi Harga (Answer-First)
+- [Biaya Jasa Bor Pile per Meter 2026](https://borpilenusantara.com/artikel/biaya-jasa-bor-pile-per-meter-2026/)
+- [Pondasi Bore Pile Rumah Tinggal 2–3 Lantai](https://borpilenusantara.com/artikel/bore-pile-rumah-tinggal-2-3-lantai/)
+- [Bore Pile Mini Hydraulic Dry System Bebas Lumpur](https://borpilenusantara.com/artikel/bore-pile-mini-hydraulic-dry-system-bebas-lumpur/)
+- [Contiguous Bore Pile Dinding Penahan Tanah & Basement](https://borpilenusantara.com/artikel/bore-pile-dinding-penahan-tanah-contiguous-pile/)
+- [Metode Bore Pile Hydraulic Rotary Rig Gedung Bertingkat](https://borpilenusantara.com/artikel/metode-bore-pile-hydraulic-rotary-rig-gedung-bertingkat/)
+- [Metode Wash Boring Mini Crane Akses Sempit](https://borpilenusantara.com/artikel/metode-wash-boring-mini-crane-akses-sempit/)
+- [Silent Jacking Pile (HSPD) Bebas Getaran](https://borpilenusantara.com/artikel/mengenal-silent-jacking-pile-hspd-bebas-getaran/)
+- [Perbedaan Bor Pile dan Strauss Pile](https://borpilenusantara.com/artikel/perbedaan-bor-pile-dan-strauss-pile/)
+- [Pentingnya Uji Sondir Tanah Sebelum Bor Pile](https://borpilenusantara.com/artikel/pentingnya-uji-sondir-tanah-sebelum-bor-pile/)
+- [Perhitungan Daya Dukung Tiang Bore Pile (N-SPT)](https://borpilenusantara.com/artikel/perhitungan-kapasitas-daya-dukung-tiang-bore-pile-spt/)
+- [Estimasi Volume Beton & Waste Factor Bore Pile](https://borpilenusantara.com/artikel/estimasi-kebutuhan-volume-beton-dan-waste-factor-bore-pile/)
+- [Perhitungan Besi Tulangan Spiral Bore Pile (SNI 2847:2019)](https://borpilenusantara.com/artikel/perhitungan-kebutuhan-besi-tulangan-spiral-bore-pile/)
+- [Solusi Tanah Longsor dengan Casing Baja Sementara](https://borpilenusantara.com/artikel/solusi-tanah-longsor-casing-baja-bore-pile/)
+- [Stabilisasi Dinding Lubang Bor Pile: Bentonite vs Polimer](https://borpilenusantara.com/artikel/stabilisasi-dinding-lubang-bor-pile-bentonite-dan-polimer/)
+- [Standar Pengecoran Pipa Tremi Bore Pile](https://borpilenusantara.com/artikel/standar-pengecoran-pipa-tremi-bore-pile/)
+- [Penyebab Beton Tiang Bor Keropos (Honeycombing)](https://borpilenusantara.com/artikel/penyebab-beton-tiang-bor-keropos-honeycombing/)
+- [SOP Pengelolaan & Sedot Lumpur Bore Pile](https://borpilenusantara.com/artikel/sop-pengelolaan-dan-sedot-lumpur-bore-pile/)
+- [SOP Uji Integritas Tiang PIT & PDA Test](https://borpilenusantara.com/artikel/sop-pengujian-integritas-tiang-pit-dan-pda-test-pondasi/)
+
+## Hub Layanan Geoteknik per Wilayah Utama
+- [Jasa Bor Pile Jakarta & Jabodetabek](https://borpilenusantara.com/artikel/jasa-bor-pile-jakarta-jabodetabek/)
+- [Jasa Bor Pile Cikarang & Karawang](https://borpilenusantara.com/artikel/jasa-bor-pile-cikarang-karawang/)
+- [Jasa Bor Pile Bandung & Cimahi](https://borpilenusantara.com/artikel/jasa-bor-pile-bandung-cimahi/)
+- [Jasa Bor Pile Semarang & Demak (Lahan Rob)](https://borpilenusantara.com/artikel/jasa-bor-pile-semarang-demak-rob/)
+- [Jasa Bor Pile Solo & Jogja](https://borpilenusantara.com/artikel/jasa-bor-pile-solo-jogja/)
+- [Jasa Bor Pile Surabaya & Sidoarjo](https://borpilenusantara.com/artikel/jasa-bor-pile-surabaya-sidoarjo/)
+- [Jasa Bor Pile Malang & Kota Batu](https://borpilenusantara.com/artikel/jasa-bor-pile-malang-batu/)
+- [Jasa Bor Pile Bali (Denpasar, Badung & Gianyar)](https://borpilenusantara.com/artikel/jasa-bor-pile-bali-denpasar-badung/)

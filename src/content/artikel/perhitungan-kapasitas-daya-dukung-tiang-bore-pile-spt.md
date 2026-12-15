@@ -10,7 +10,11 @@ heroImage: '/images/machine-pda.webp'
 featured: true
 ---
 
-# Perhitungan Kapasitas Daya Dukung Tiang Bore Pile Berdasarkan Data N-SPT & Sondir Tanah
+## Jawaban Singkat
+
+Daya dukung izin tiang bore pile ($Q_{all}$) dihitung dari kombinasi tahanan ujung (*end bearing*) dan tahanan gesek selimut (*skin friction*) berdasarkan data N-SPT atau Sondir dibagi faktor keamanan (SF 2,5–3) sesuai SNI 8460:2017.
+
+---
 
 Salah satu kesalahan paling fatal dalam perencanaan konstruksi pondasi dalam adalah **menentukan kedalaman tiang bor hanya berdasarkan asumsi visual kedalaman tanah tetangga tanpa mengacu pada data penyelidikan tanah (*soil investigation*) yang valid**. Di lapangan, kondisi stratigrafi tanah sangat bervariasi; lapisan tanah keras (*bearing stratum*) bisa bergelombang tajam bahkan dalam satu tapak proyek berjarak 15 meter.
 

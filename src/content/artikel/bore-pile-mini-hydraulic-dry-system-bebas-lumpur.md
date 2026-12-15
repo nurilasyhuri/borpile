@@ -10,6 +10,12 @@ heroImage: '/images/machine-minihydraulic.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+Bore Pile Mini Hydraulic Dry System menggunakan mata bor auger kering bertenaga hidrolik tanpa sirkulasi air lumpur, sehingga area kerja perumahan padat, ruko, dan proyek renovasi tetap bersih, cepat, bebas becek, serta menghemat biaya truk sedot lumpur.
+
+---
+
 Salah satu kendala terbesar dalam pengerjaan pondasi bore pile konvensional di area perkotaan yang padat adalah **masalah sirkulasi air dan limbah lumpur cair (*slurry*)**. Pada proyek renovasi gedung kantor aktif, rumah sakit, pusat perbelanjaan, atau area basement dengan ruang terbatas, ceceran lumpur cair berpotensi mengganggu operasional lingkungan dan memicu komplain warga.
 
 Untuk menjawab kebutuhan lingkungan kerja bersih (*clean site*), metode **Bore Pile Mini Hydraulic Dry System (Metode Putar Kering)** menjadi pilihan favorit kontraktor modern.

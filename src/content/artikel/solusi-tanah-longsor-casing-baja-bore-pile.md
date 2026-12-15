@@ -10,7 +10,11 @@ heroImage: '/images/machine-rig.webp'
 featured: false
 ---
 
-# Metode Casing Baja Sementara (Temporary Casing) untuk Mengatasi Lubang Bor Runtuh
+## Jawaban Singkat
+
+Pemasangan *temporary steel casing* (pipa selubung baja sementara) pada kedalaman 3–6 meter pertama mencegah dinding lubang bor longsor pada lapisan pasir lepas atau tanah urugan lunak, menjaga diameter tiang tetap utuh hingga pengecoran selesai.
+
+---
 
 Salah satu mimpi buruk paling berbahaya dalam pelaksanaan pengeboran pondasi tiang bor pile adalah **terjadinya keruntuhan dinding lubang bor (*borehole wall collapse / sloughing*)**. Keruntuhan ini umumnya terjadi ketika mata bor menembus lapisan tanah berbutir kasar tanpa kohesi (seperti pasir lepas, gravel/kerikil), tanah urukan puing non-kompak, atau ketika tekanan rembesan air tanah (*seepage pressure*) melebihi kapasitas stabilitas tanah alami.
 

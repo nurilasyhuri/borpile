@@ -10,6 +10,12 @@ heroImage: '/images/machine-hspd.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+Hydraulic Static Pile Driver (HSPD) atau Silent Jacking Pile menekan tiang pancang beton pracetak (mini pile / spun pile) menggunakan gaya tekan hidrolik murni tanpa pukulan hammer, sehingga 100% bebas getaran dan kebisingan di kawasan perkotaan padat.
+
+---
+
 Di area perkotaan yang padat penduduk, penggunaan metode tiang pancang konvensional sistem tumbuk (*drop hammer* atau *diesel hammer*) seringkali mendapat penolakan keras dari warga sekitar. Dentuman keras yang memekakkan telinga serta gelombang getaran kejut yang merambat ke tanah rawan menyebabkan dinding rumah tetangga retak, kaca pecah, hingga kerusakan struktur pondasi lama.
 
 Sebagai alternatif modern yang ramah lingkungan dan legal secara regulasi perkotaan, **Silent Jacking Pile menggunakan mesin HSPD (*Hydraulic Static Pile Driver*)** hadir sebagai solusi pemancangan berdaya dukung tinggi tanpa getaran.

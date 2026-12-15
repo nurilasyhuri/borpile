@@ -10,7 +10,11 @@ heroImage: '/images/machine-rig.webp'
 featured: true
 ---
 
-# Metode Kerja Bore Pile Hydraulic Rotary Rig untuk Konstruksi Gedung & Jembatan
+## Jawaban Singkat
+
+Hydraulic Rotary Rig (SANY/Zoomlion/Bauer) adalah metode pengeboran berkapasitas besar untuk tiang diameter 60–120 cm hingga kedalaman >30 meter pada proyek gedung bertingkat, jembatan, dan infrastruktur berat dengan produktivitas tinggi dan vertikalitas presisi.
+
+---
 
 Dalam pembangunan gedung bertingkat tinggi (*high-rise building*), jembatan bentang panjang, dermaga pelabuhan, dan fasilitas industri berat, beban aksial dan lateral yang ditransfer oleh kolom struktur ke lapisan tanah dasar sangat masif. Menggunakan metode pengeboran mini crane konvensional untuk tiang berdiameter besar (>Ø60 cm) pada formasi tanah keras cadas akan memakan waktu berbulan-bulan dan memiliki keterbatasan torsi mesin.
 

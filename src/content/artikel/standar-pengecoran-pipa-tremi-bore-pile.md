@@ -10,6 +10,12 @@ heroImage: '/images/machine-tremie.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+Pengecoran bawah air/lumpur pada bore pile wajib memakai pipa tremi hingga dasar lubang dengan ujung pipa selalu terbenam minimal 1,5–2 meter di dalam beton segar, menggunakan beton ready mix slump 18±2 cm agar lumpur terdorong ke atas tanpa tercampur ke badan tiang.
+
+---
+
 Keberhasilan konstruksi pondasi bore pile tidak hanya ditentukan oleh kelurusan lubang galian dan kedalaman tanah keras, melainkan juga sangat dipengaruhi oleh **proses pengecoran beton (*concreting process*)**. Pengecoran lubang bor pile basah yang penuh dengan air tanah atau lumpur memerlukan keahlian khusus agar mutu beton tetap padat sempurna tanpa rongga udara (*honeycombing*) atau segregasi pasir.
 
 Metode standar internasional dan SNI 8460:2017 yang wajib diterapkan untuk pengecoran bawah air adalah **Sistem Pipa Tremi (*Tremie Pipe Method*)**.

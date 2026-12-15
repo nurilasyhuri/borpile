@@ -10,7 +10,11 @@ heroImage: '/images/machine-strauss.webp'
 featured: true
 ---
 
-# Perbedaan Bor Pile dan Strauss Pile: Mana Pilihan Tepat untuk Proyek Konstruksi?
+## Jawaban Singkat
+
+Strauss pile (bor manual tenaga manusia) cocok untuk bangunan ringan 1–2 lantai dengan kedalaman ≤6 meter di tanah lunak tanpa batuan, sedangkan bore pile mesin (Mini Crane / Hydraulic Rig) wajib dipilih untuk kedalaman >6–30 meter, diameter besar, tanah keras/berair, dan beban struktur berat.
+
+---
 
 Dalam perencanaan struktur bangunan bertingkat, pemilihan jenis pondasi dalam memegang peranan krusial terhadap stabilitas jangka panjang dan efisiensi biaya konstruksi. Dua metode pengeboran yang paling sering dipertimbangkan oleh pemilik bangunan maupun perencana struktur adalah **Bore Pile Mesin (Mini Crane / Hydraulic)** dan **Strauss Pile (Bor Manual Tenaga Manusia)**.
 

@@ -10,7 +10,11 @@ heroImage: '/images/machine-rig.webp'
 featured: false
 ---
 
-# Jasa Bor Pile Cikarang & Karawang: Pondasi Beban Berat Kawasan Industri Pabrik & Gudang
+## Jawaban Singkat
+
+Kawasan industri Cikarang, Bekasi, dan Karawang (MM2100, Jababeka, KIIC, Suryacipta) membutuhkan tiang bore pile diameter 50–100 cm menggunakan Hydraulic Rotary Rig untuk menopang beban dinamis mesin pabrik, gudang logistik, dan lantai *heavy-duty* sesuai standar SNI 8460:2017.
+
+---
 
 Kawasan industri Cikarang dan Karawang menampung fasilitas manufaktur, gudang logistik high-bay, dan pusat data dengan beban lantai mencapai 8-10 ton/m2. Pondasi bore pile kapasitas beban tinggi menjadi tulang punggung keselamatan struktur pabrik.
 

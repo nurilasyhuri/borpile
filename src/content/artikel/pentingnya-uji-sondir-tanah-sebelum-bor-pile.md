@@ -10,6 +10,12 @@ heroImage: '/images/machine-pda.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+Uji Sondir (CPT) wajib dilakukan sebelum pengeboran bore pile untuk memetakan kedalaman lapisan tanah keras ($q_c \ge 150\text{–}250\text{ kg/cm}^2$), menentukan panjang & diameter tiang paling efisien, serta menghindari pemborosan RAB atau kegagalan daya dukung pondasi.
+
+---
+
 Sebelum mendatangkan alat berat pengeboran bore pile ke lokasi proyek, langkah pertama yang wajib dilakukan oleh perencana struktur maupun kontraktor adalah **penyelidikan geoteknik melalui uji sondir (*Cone Penetration Test* / CPT)**. 
 
 Di berbagai wilayah di Indonesia yang memiliki keragaman kondisi geologis, karakteristik daya dukung tanah dapat berbeda drastis meskipun hanya berjarak beberapa ratus meter. Melakukan pengeboran tiang bor tanpa panduan data sondir ibarat membangun rumah di atas tebakan berisiko tinggi.

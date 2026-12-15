@@ -10,7 +10,11 @@ heroImage: '/images/engineer-team.webp'
 featured: false
 ---
 
-# Perhitungan Kebutuhan Besi Tulangan Spiral Tiang Bor Pile Sesuai SNI 2847:2019
+## Jawaban Singkat
+
+Tulangan sangkar bore pile terdiri dari besi pokok longitudinal ulir (D13–D22 sesuai momen & beban aksial) dan sengkang spiral polos/ulir (Ø8–Ø10 jarak 10–15 cm) dengan selimut beton minimal 75 mm sesuai SNI 2847:2019 agar tulangan terlindung dari korosi air tanah.
+
+---
 
 Fabrikasi keranjang tulangan (*rebar cage*) tiang bor pile menentukan kapasitas menahan momen lentur gempa dan gaya lateral tanah. Kesalahan menghitung panjang lewatan (*lap splice*) atau spasi begel spiral berisiko menggagalkan integritas struktural.
 

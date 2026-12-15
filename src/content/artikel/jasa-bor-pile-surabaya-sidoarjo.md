@@ -10,7 +10,11 @@ heroImage: '/images/machine-rotary.webp'
 featured: false
 ---
 
-# Jasa Bor Pile Surabaya & Sidoarjo: Solusi Pondasi Tanah Lempung Lembek & Akses Padat
+## Jawaban Singkat
+
+Dominasi tanah lempung lunak (*soft marine clay*) di Surabaya, Sidoarjo, dan Gresik menuntut pengeboran tiang dalam 12–24 meter dengan pipa tremi penuh dan stabilisasi lubang bor agar struktur rumah, ruko, maupun gudang tidak mengalami kemiringan.
+
+---
 
 Karakteristik geoteknik di wilayah metropolitan **Surabaya dan Sidoarjo** didominasi oleh endapan aluvial pantai dan delta sungai dengan lapisan lempung sangat lunak (*soft to very soft clay*) yang tebal. Pada berbagai kawasan seperti Surabaya Barat, Rungkut, Kenjeran, Waru, hingga Gedangan Sidoarjo, nilai tahanan konus uji sondir ($q_c$) pada kedalaman 0 hingga 8 meter kerap berada di bawah 15 kg/cm².
 

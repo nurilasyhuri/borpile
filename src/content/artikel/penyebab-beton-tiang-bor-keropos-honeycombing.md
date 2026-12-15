@@ -10,7 +10,11 @@ heroImage: '/images/machine-tremie.webp'
 featured: false
 ---
 
-# Penyebab Beton Tiang Bor Keropos (Honeycombing) dan Cara Menghindari Cacat Cor Pipa Tremi
+## Jawaban Singkat
+
+Beton tiang bor keropos (*honeycombing*) umumnya dipicu oleh pengecoran tanpa pipa tremi, nilai slump terlalu kaku (<16 cm), pengangkatan tremi melebihi permukaan beton basah, atau keruntuhan dinding tanah. Pencegahan wajib menggunakan beton slump 18±2 cm dan pengecoran kontinu melalui pipa tremi.
+
+---
 
 Cacat struktural pada tiang bore pile seperti rongga keropos (*honeycombing*), inklusi lumpur (*mud inclusion*), dan segregasi beton merupakan bahaya laten yang tersembunyi di bawah tanah. Jika tidak dicegah, daya dukung aksial tiang dapat merosot hingga lebih dari 60%.
 

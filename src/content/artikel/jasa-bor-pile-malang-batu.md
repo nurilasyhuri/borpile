@@ -10,7 +10,11 @@ heroImage: '/images/machine-minicrane.webp'
 featured: false
 ---
 
-# Jasa Bor Pile Malang Raya & Kota Batu: Solusi Pondasi Tanah Pasir Vulkanik & Akses Gang Sempit
+## Jawaban Singkat
+
+Karakter tanah pasir vulkanik dan akses jalan padat di Malang Raya dan Kota Batu ditangani secara presisi oleh Borpile Nusantara menggunakan casing baja sementara (*temporary casing*) agar dinding lubang tidak longsor selama pengeboran dan pengecoran.
+
+---
 
 Malang Raya dan Kota Batu memiliki formasi tanah pasir vulkanik Gunung Semeru-Arjuno yang gembur di permukaan namun stabil di kedalaman. Pembangunan villa resort berkontur dan hunian padat menuntut alat mini crane lincah tanpa getaran.
 

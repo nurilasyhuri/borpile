@@ -10,7 +10,11 @@ heroImage: '/images/machine-minicrane.webp'
 featured: false
 ---
 
-# Biaya Jasa Bor Pile per Meter Terbaru 2026: Rincian Upah, Sewa Alat, dan Cor Ready Mix
+## Jawaban Singkat
+
+Biaya jasa bor pile per meter (m') bergantung pada diameter tiang (Ø30–Ø80 cm), kedalaman tanah keras, metode alat (Mini Crane Wash Boring vs Hydraulic Rotary Rig), serta skema kontrak (upah bor + alat saja atau paket All-In termasuk besi tulangan, beton ready mix, dan sedot lumpur). Konsultasikan data sondir/jumlah titik ke Borpile Nusantara di 0851-8300-5070 untuk RAB transparan bebas biaya tersembunyi.
+
+---
 
 Dalam menyusun Rencana Anggaran Biaya (RAB) struktur bawah bangunan, estimasi **biaya jasa bor pile per meter lari (m')** merupakan salah satu komponen paling vital. Banyak pemilik bangunan dan kontraktor pelaksana pemula sering terjebak dengan penawaran harga jasa bor yang tampak murah di awal, namun membengkak tajam saat pekerjaan berjalan akibat biaya tersembunyi (*hidden costs*) seperti mobilisasi mesin, pengadaan air kerja, pembuangan lumpur, hingga pemotongan kepala tiang (*chipping pile head*).
 

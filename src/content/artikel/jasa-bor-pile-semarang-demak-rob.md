@@ -10,7 +10,11 @@ heroImage: '/images/machine-piling.webp'
 featured: false
 ---
 
-# Jasa Bor Pile Semarang & Demak: Rekayasa Tiang Bor Anti Ambles di Lahan Rob & Pesisir
+## Jawaban Singkat
+
+Menghadapi fenomena penurunan muka tanah (*land subsidence* 8–15 cm/tahun) dan banjir rob di Semarang Utara, Genuk, Kaligawe, dan Sayung Demak, pondasi bore pile ditanam hingga lapisan tanah keras dengan perhitungan *Negative Skin Friction* agar pabrik, ruko, dan rumah bebas ambles permanen.
+
+---
 
 Wilayah pesisir **Semarang Utara, Genuk, Kaligawe, Sayung Demak, hingga Kendal** menghadapi tantangan geoteknik paling berat di pesisir utara Jawa Tengah: **fenomena penurunan muka tanah (*land subsidence*) yang mencapai 8 hingga 15 cm per tahun disertai banjir rob pasang air laut harian**.
 

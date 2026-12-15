@@ -10,6 +10,12 @@ heroImage: '/images/machine-vacuum.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+Lumpur hasil sirkulasi wash boring harus dialirkan ke bak pengendap (*settling pit*) lalu disedot secara berkala menggunakan truk tangki vacuum 4.000 liter menuju lokasi pembuangan resmi agar saluran drainase lingkungan tidak tersumbat dan proyek bebas komplain warga.
+
+---
+
 Pekerjaan pondasi bore pile metode basah (*wash boring*) menghasilkan volume lumpur cair (*drilling slurry*) yang cukup signifikan. Pada proyek berkapasitas 30 hingga 50 titik tiang bor, akumulasi lumpur cair dapat mencapai puluhan meter kubik. Tanpa tata kelola pembuangan yang profesional, limbah lumpur berisiko mencemari saluran drainase lingkungan, meluber ke jalan raya perkotaan, dan memicu sanksi tegas dari dinas lingkungan hidup.
 
 Sebagai kontraktor pondasi terpadu di Indonesia, **Borpile Nusantara menerapkan Standar Operasional Prosedur (SOP) pengelolaan dan penyedotan lumpur menggunakan armada truk tangki vacuum mandiri**.

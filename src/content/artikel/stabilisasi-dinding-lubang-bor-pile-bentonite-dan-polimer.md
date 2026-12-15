@@ -10,7 +10,11 @@ heroImage: '/images/machine-vacuum.webp'
 featured: true
 ---
 
-# Stabilisasi Dinding Lubang Bor Pile: Penggunaan Cairan Bentonite vs Polimer Sintetis
+## Jawaban Singkat
+
+Cairan stabilisator *bentonite slurry* atau *polimer sintetis* menciptakan tekanan hidrostatis positif di dalam lubang bor untuk menahan keruntuhan dinding tanah berpasir dan muka air tanah tinggi. Polimer unggul dalam hal kebersihan, waktu pengendapan cepat, dan pembuangan yang lebih ramah lingkungan.
+
+---
 
 Pengeboran tiang bor pile pada lapisan tanah berpasir lepas (*loose sand*), lanau berair, atau tanah rawa pesisir selalu dibayangi oleh risiko **keruntuhan dinding lubang bor (*borehole wall caving*)**. Ketika lubang bor runtuh sebelum keranjang tulangan dan pipa tremi dimasukkan, lubang akan tertutup kembali oleh longsoran pasir, menyebabkan matabor terjepit, volume tanah galian melonjak tak terkendali, dan memicu rongga amblesan (*sinkhole*) di permukaan tanah sekitar area kerja.
 

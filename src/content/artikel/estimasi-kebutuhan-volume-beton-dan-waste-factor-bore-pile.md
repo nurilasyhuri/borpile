@@ -10,7 +10,11 @@ heroImage: '/images/machine-tremie.webp'
 featured: true
 ---
 
-# Estimasi Kebutuhan Volume Beton Ready Mix & Overbreak Factor Tiang Bor Pile
+## Jawaban Singkat
+
+Volume beton teoritis tiang bor dihitung dengan rumus $V = \frac{1}{4} \pi D^2 \times H$, lalu wajib ditambah *overbreak / waste factor* sebesar 10%–20% (tergantung kelunakan tanah dan pemakaian casing) agar elevasi *cut-off level* kepala tiang tetap tercapai tanpa kekurangan beton saat pengecoran pipa tremi.
+
+---
 
 Salah satu masalah paling umum yang dihadapi estimator proyek dan pelaksana lapangan saat pengecoran tiang bor pile adalah **terjadinya kekurangan volume beton ready mix di tengah proses pengecoran (*short pouring*)**, atau sebaliknya **pembengkakan biaya akibat pemborosan beton (*waste*) yang tidak terprediksi**.
 

@@ -10,7 +10,11 @@ heroImage: '/images/machine-strauss.webp'
 featured: false
 ---
 
-# Pondasi Bore Pile Rumah Tinggal 2–3 Lantai: Bebas Retak Tembok, Kuat, & Hemat Biaya
+## Jawaban Singkat
+
+Untuk rumah tinggal 2–3 lantai di lahan bekas sawah, tanah urugan, atau lingkungan padat, pondasi bore pile diameter 30–40 cm (kedalaman 6–12 m sesuai uji sondir) mencegah dinding retak akibat penurunan tidak merata (*differential settlement*) tanpa getaran yang merusak rumah tetangga.
+
+---
 
 Membangun hunian bertingkat 2 hingga 3 lantai sering kali dihadapkan pada kekhawatiran terbesar pemilik rumah: **terjadinya retak rambut hingga retak struktural diagonal pada tembok kamar, lantai keramik terangkat (popping), serta pintu dan jendela yang sulit ditutup setelah 1–2 tahun ditempati**.
 

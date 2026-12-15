@@ -10,7 +10,11 @@ heroImage: '/images/machine-pda.webp'
 featured: true
 ---
 
-# SOP Pengujian Integritas Tiang Pile Integrity Test (PIT) & PDA Test Pondasi Bor Pile
+## Jawaban Singkat
+
+Pile Integrity Test (PIT) memeriksa keutuhan fisik beton sepanjang tiang bor (mendeteksi retak atau *necking*) secara cepat dan non-destruktif, sedangkan Pile Driving Analyzer (PDA Test) memverifikasi kapasitas daya dukung aksial aktual tiang terhadap beban rencana.
+
+---
 
 Karena tiang bor pile dicor di dalam tanah (*underground cast-in-situ*), kualitas fisik tiang tidak dapat diinspeksi secara kasat mata setelah selesai dikerjakan. Cacat pengecoran seperti **penyempitan penampang (*necking*)**, rongga udara atau kantong lumpur terjepit (*honeycombing / soil intrusion*), patahan tiang akibat gaya geser tanah, hingga keropos beton adalah ancaman tersembunyi yang berisiko meruntuhkan struktur bangunan jika tidak terdeteksi sejak awal.
 
